@@ -1,0 +1,22 @@
+body{
+    background: rgb(22, 24, 28);
+    border: rgb(47, 51, 54);
+}
+.username{
+    color: rgb(231, 233, 234);
+    font-size: 17px;
+    font-weight: 800;
+}
+.content{
+    color: rgb(231, 233, 234);
+    font-size: 15px;
+    font-weight: normal;
+}
+.timestamp{
+    color: rgb(113, 118, 123); 
+    font-size: 15px;
+    font-weight: normal;
+}
+.action-button{
+    background: pink;
+}
